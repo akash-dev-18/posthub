@@ -8,7 +8,7 @@ from datetime import timedelta, datetime, timezone
 
 from . import config, database, models, services, schemas
 
-# Token Url wahi hona chahiye jo tera login route hai (e.g., "/auth/login")
+
 oauth2scheme = OAuth2PasswordBearer(tokenUrl="login")
 
 
